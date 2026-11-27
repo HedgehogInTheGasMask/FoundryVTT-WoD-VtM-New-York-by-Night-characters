@@ -1,0 +1,52 @@
+{
+  "id": "new-york",
+  "title": "New York by Night",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "12"
+  },
+  "packs": [
+    {
+      "name": "characters",
+      "label": "Characters",
+      "path": "packs/characters",
+      "type": "Actor",
+      "system": "worldofdarkness",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "oruzhiebronya",
+      "label": "Оружие/Броня",
+      "path": "packs/oruzhiebronya",
+      "type": "Item",
+      "system": "worldofdarkness",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "discipliny",
+      "label": "Дисциплины",
+      "path": "packs/discipliny",
+      "type": "Item",
+      "system": "worldofdarkness",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "authors": [
+    {
+      "name": "hedgehog in the gas mask",
+      "discord": "1489_ne_nacist",
+      "flags": {}
+    }
+  ],
+  "url": "https://raw.githubusercontent.com/HedgehogInTheGasMask/characters-module-new-york-VtM-v20/refs/heads/main/module.json?token=GHSAT0AAAAAADLDV5AUPJ7LJVLFYFE2LWCI2GGB3LQ"
+}
